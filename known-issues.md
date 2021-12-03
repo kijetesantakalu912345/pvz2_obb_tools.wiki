@@ -1,0 +1,1 @@
+1. the pgsr/rsgp extractor script can't extract packages.rsgp (aka .pgsr) because it has multiple files in it and, the script will add all the data into one file. also the function that extracts the file's name from the pgsr header breaks something. (NOT the json file name list script)
